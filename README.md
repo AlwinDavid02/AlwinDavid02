@@ -18,7 +18,7 @@
 
 ```python
 class AlwinDavid:
-    role       = "GenAI Engineer"
+    role       = "AI Engineer"
     location   = "Bengaluru, India 🇮🇳"
     experience = "~2 years in production AI"
     
